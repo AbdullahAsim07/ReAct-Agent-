@@ -23,7 +23,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://re-act-agent.vercel.app/",
+        "https://re-act-agent.vercel.app",
     ],
     allow_credentials=False,
     allow_methods=["*"],
