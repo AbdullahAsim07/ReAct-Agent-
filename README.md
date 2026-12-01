@@ -23,7 +23,7 @@
 
 <br/>
 
-**[Live AI Agent](YOUR_VERCEL_URL) · [Backend API](https://react-agent-awlg.onrender.com) · [API Documentation](https://react-agent-awlg.onrender.com/docs)**
+**[Live AI Agent](https://re-act-agent.vercel.app/) · [Backend API](https://react-agent-awlg.onrender.com) · [API Documentation](https://react-agent-awlg.onrender.com/docs)**
 
 <br/>
 
@@ -362,7 +362,7 @@ npm run dev
 
 Frontend:
 
-`http://localhost:3000`
+`https://re-act-agent.vercel.app/`
 
 ---
 
@@ -404,7 +404,7 @@ The application uses separate deployment environments for frontend and backend s
 
 **API Documentation:** https://react-agent-awlg.onrender.com/docs
 
-**Live Frontend:** Replace `YOUR_VERCEL_URL` with the actual Vercel deployment URL.
+**Live Frontend:** Replace https://re-act-agent.vercel.app/ with the actual Vercel deployment URL.
 
 ---
 
